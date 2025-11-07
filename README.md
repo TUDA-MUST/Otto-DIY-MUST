@@ -1,4 +1,4 @@
-<img src="img/tud_logo.png" align="right" width="140"/>
+<img src="img/tuda_logo.png" align="right" width="140"/>
 
 # Otto DIY MUST
 [![Badge](https://img.shields.io/badge/Built%20w%2F-KiCad-blue)](https://www.kicad.org/)
@@ -14,6 +14,10 @@ An open-source, classroom-ready PCB and hardware update for the [Otto DIY robot]
 * Automatic charging and programming while charging via TP4056-based circuitry and workflow support.
 * Clear silkscreen labeling and logical connector grouping to prevent wiring mistakes by learners.
 * Durable mechanics with metal‑gear servos and 3D‑printed housings in multiple colors for personalization.
+
+## Introduction
+
+This design was developed and refined for TU Darmstadt’s “Schülerinnen Projekttage” (Girls’ Project Days) workshops, enabling learners to build and program individualized robots in a time‑boxed, facilitator‑led session. The improved PCB reduces downtime from charging and wiring mistakes, allowing more time for creative programming tasks and project extension activities.
 
 ## Citation
 
