@@ -1,0 +1,24 @@
+<img src="img/tud_logo.png" align="right" width="140"/>
+
+# Otto DIY MUST
+[![Badge](https://img.shields.io/badge/Built%20w%2F-KiCad-blue)](https://www.kicad.org/)
+
+<img align="right" src="img/_DSC3524_square_bg.png"  width="120">
+
+An open-source, classroom-ready PCB and hardware update for the [Otto DIY robot](https://www.ottodiy.com/), developed to improve reliability, reduce power consumption, and streamline assembly in hands-on STEM workshops at the Technical University of Darmstadt. This repository contains the hardware design files, 3D-printable parts, firmware references, and educator guides to run student-centered build-and-program sessions where learners construct and program individualized robots.
+
+## Highlights
+
+* Lower power consumption and longer runtime through optimized power management and LiPo integration.
+* USB‑C connector for robust, reversible power and data, simplifying classroom use.
+* Automatic charging and programming while charging via TP4056-based circuitry and workflow support.
+* Clear silkscreen labeling and logical connector grouping to prevent wiring mistakes by learners.
+* Durable mechanics with metal‑gear servos and 3D‑printed housings in multiple colors for personalization.
+
+## Citation
+
+If you would like to reference our project, feel free to support us by citing our research paper:\
+
+## References
+
+

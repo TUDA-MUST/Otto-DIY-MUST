@@ -1,0 +1,13 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "JST-XH")(type "KiCad")(uri "${KIPRJMOD}/B2B-XH-A_LF__SN_")(options "")(descr ""))
+  (lib (name "MT9700")(type "KiCad")(uri "${KIPRJMOD}/MT9700.pretty")(options "")(descr ""))
+  (lib (name "USB-Buchse")(type "KiCad")(uri "${KIPRJMOD}/U254-051T-4BH83-F1S")(options "")(descr ""))
+  (lib (name "SN74HC08PWR")(type "KiCad")(uri "${KIPRJMOD}/SN74HC08PWR")(options "")(descr ""))
+  (lib (name "footprints")(type "KiCad")(uri "${KIPRJMOD}/LMR33630AQRNXRQ1/footprints.pretty")(options "")(descr ""))
+  (lib (name "TS-1187A-B-A-B")(type "KiCad")(uri "${KIPRJMOD}/TS-1187A-B-A-B")(options "")(descr ""))
+  (lib (name "TP4056")(type "KiCad")(uri "${KIPRJMOD}/TP4056")(options "")(descr ""))
+  (lib (name "TPS61022RWUR")(type "KiCad")(uri "${KIPRJMOD}/TPS61022RWUR")(options "")(descr ""))
+  (lib (name "X322516MLB4SI")(type "KiCad")(uri "${KIPRJMOD}/X322516MLB4SI")(options "")(descr ""))
+  (lib (name "divers")(type "KiCad")(uri "${KIPRJMOD}/divers")(options "")(descr ""))
+)

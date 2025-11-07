@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP SN74HC08PWR
+D Quadruple 2-Input Positive-AND Gates
+K
+F http://www.ti.com/lit/gpn/sn74hc08
+$ENDCMP
+#
+#End Doc Library
