@@ -29,6 +29,9 @@ This design was developed and refined for TU Darmstadt’s “Schülerinnen Proj
     
 <summary>Changelog</summary>
 
+### 2.1
+* widened THT pads for easier soldering of switch
+* silkscreen improvements/renaming
 ### 2.0
 * changed 9V battery to lipo battery with charging IC
 * unified charging and programming into one USB-C port
