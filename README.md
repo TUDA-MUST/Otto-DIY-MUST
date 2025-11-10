@@ -25,6 +25,17 @@ An open-source, classroom-ready PCB and hardware update for the [Otto DIY robot]
 
 This design was developed and refined for TU Darmstadt’s “Schülerinnen Projekttage” (Girls’ Project Days) workshops, enabling learners to build and program individualized robots in a time‑boxed, facilitator‑led session. The improved PCB reduces downtime from charging and wiring mistakes, allowing more time for creative programming tasks and project extension activities.
 
+<details>
+    
+<summary>Changelog</summary>
+
+### 2.0
+* changed 9V battery to lipo battery with charging IC
+* unified charging and programming into one USB-C port
+* replaced linear voltage regulator with switching converter
+
+</details>
+
 ## Citation
 
 If you would like to reference our project, feel free to support us by citing our research paper:\
