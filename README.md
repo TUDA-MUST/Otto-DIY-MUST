@@ -26,6 +26,8 @@ If you would like to reference our project, feel free to support us by citing ou
 
 ## References
 
+This work is based on the famous [Otto DIY robot](https://www.ottodiy.com/).
+
 ## License: CC-BY-SA
 
 This work is licensed under a
