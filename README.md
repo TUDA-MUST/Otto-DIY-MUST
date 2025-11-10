@@ -1,7 +1,9 @@
 <img src="doc/img/tuda_logo.png" align="right" width="140"/>
 
 # Otto DIY MUST
-[![Badge_must](https://img.shields.io/badge/Made_by-MUST-blue)](https://www.etit.tu-darmstadt.de/must/home_must/index.en.jsp) [![Badge](https://img.shields.io/badge/Built%20w%2F-KiCad-blue)](https://www.kicad.org/) [![CC BY-NC 4.0][cc-by-nc-shield]][cc-by-nc]
+[![Badge_must](https://img.shields.io/badge/Made_by-MUST-blue)](https://www.etit.tu-darmstadt.de/must/home_must/index.en.jsp)
+[![Badge](https://img.shields.io/badge/Built%20w%2F-KiCad-blue)](https://www.kicad.org/)
+[![CC BY-NC 4.0][cc-by-nc-shield]][cc-by-nc]
 
 <img align="right" src="doc/img/_DSC3524_square_bg.png"  width="120">
 
