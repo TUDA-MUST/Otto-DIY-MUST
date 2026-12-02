@@ -1,0 +1,61 @@
+cff-version: 1.2.0
+message: "If you use or refer to this project, please cite our paper (see preferred-citation)."
+title: "Otto DIY MUST"
+abstract: "Open-source, classroom-ready PCB and hardware update for the Otto DIY robot, developed for hands-on STEM workshops at TU Darmstadt."
+type: software
+repository-code: "https://github.com/TUDA-MUST/Otto-DIY-MUST"
+license: CC-BY-SA-4.0
+keywords: [otto, ottodiy, pcb, arduino, robotics, STEM education]
+authors:
+  - given-names: Mark
+    family-names: Suppelt
+    affiliation: "Technische Universität Darmstadt"
+    orcid: "https://orcid.org/0000-0003-4954-7229"
+preferred-citation:
+  type: conference-paper
+  title: "From Assembly to Engagement: Improving Open-Source Robots to Inspire Early STEM Interest"
+  authors:
+    - given-names: Mark
+      family-names: Suppelt
+      orcid: "https://orcid.org/0000-0003-4954-7229"
+    - given-names: Sören
+      family-names: Soennecken
+      orcid: "https://orcid.org/0009-0000-6957-5177"
+    - given-names: Julian
+      family-names: Seiler
+      orcid: "https://orcid.org/0009-0008-3122-7810"
+    - given-names: Sonja
+      family-names: Wismath
+      orcid: "https://orcid.org/0000-0003-2148-7850"
+    - given-names: Sven
+      family-names: Suppelt
+      orcid: "https://orcid.org/0000-0002-2338-9333"
+    - given-names: Antoine
+      family-names: Schneider
+      orcid: "https://orcid.org/0009-0003-2304-0742"
+    - given-names: Luisa
+      family-names: Riik
+      orcid: "https://orcid.org/0009-0000-6538-0620"
+    - given-names: "Laura A. M."
+      family-names: "D'Angelo"
+      orcid: "https://orcid.org/0000-0003-1009-1324"
+    - given-names: Mario
+      family-names: Kupnik
+      orcid: "https://orcid.org/0000-0003-2287-4481"
+  collection-title: "Robotics in Education"
+  collection-type: proceedings
+  conference:
+    name: "17th International Conference on Robotics in Education (RiE 2026)"
+    city: "Wolfenbüttel"
+    country: DE
+    date-start: 2026-04-15
+    date-end: 2026-04-17
+  publisher:
+    name: "Springer Nature Switzerland"
+    city: Cham
+  year: 2027
+  start: 525
+  end: 533
+  isbn: "978-3-032-33868-6"
+  doi: "10.1007/978-3-032-33868-6_49"
+  url: "https://doi.org/10.1007/978-3-032-33868-6_49"

@@ -4,6 +4,7 @@
 [![Badge_must](https://img.shields.io/badge/Made_by-MUST-blue)](https://www.etit.tu-darmstadt.de/must/home_must/index.en.jsp)
 [![Badge](https://img.shields.io/badge/Built%20w%2F-KiCad-blue)](https://www.kicad.org/)
 [![CC BY-SA 4.0][cc-by-sa-shield]][cc-by-sa]
+[![DOI](https://img.shields.io/badge/DOI-10.1007%2F978--3--032--33868--6__49-blue)](https://doi.org/10.1007/978-3-032-33868-6_49)
 
 <img align="right" src="doc/img/_DSC3524_square_bg.png"  width="140">
 
@@ -41,7 +42,25 @@ This design was developed and refined for TU Darmstadt’s “Schülerinnen Proj
 
 ## Citation
 
-If you would like to reference our project, feel free to support us by citing our research paper:\
+If you use or refer to this project, please cite our paper:
+
+> M. Suppelt, S. Soennecken, J. Seiler, S. Wismath, S. Suppelt, A. Schneider, L. Riik, L. A. M. D’Angelo, and M. Kupnik, "From Assembly to Engagement: Improving Open-Source Robots to Inspire Early STEM Interest," in *Robotics in Education (RiE 2026)*, Lecture Notes in Networks and Systems, Springer, Cham, 2027, pp. 525–533. doi: [10.1007/978-3-032-33868-6_49](https://doi.org/10.1007/978-3-032-33868-6_49)
+
+```bibtex
+@inproceedings{Suppelt2027OttoDIYMUST,
+  author    = {Suppelt, Mark and Soennecken, S{\"o}ren and Seiler, Julian and Wismath, Sonja and Suppelt, Sven and Schneider, Antoine and Riik, Luisa and D'Angelo, Laura A. M. and Kupnik, Mario},
+  title     = {From Assembly to Engagement: Improving Open-Source Robots to Inspire Early {STEM} Interest},
+  booktitle = {Robotics in Education},
+  series    = {Lecture Notes in Networks and Systems},
+  publisher = {Springer Nature Switzerland},
+  address   = {Cham},
+  year      = {2027},
+  pages     = {525--533},
+  doi       = {10.1007/978-3-032-33868-6_49}
+}
+```
+
+GitHub also offers this citation via the **"Cite this repository"** button in the sidebar.
 
 ## References
 
@@ -50,7 +69,7 @@ This work is based on the famous [Otto DIY robot](https://www.ottodiy.com/).
 ## License: CC-BY-SA
 
 This work is licensed under a
-[Creative Commons Attribution-NonCommercial 4.0 International License][cc-by-sa].
+[Creative Commons Attribution-ShareAlike 4.0 International License][cc-by-sa].
 
 [![CC BY-SA 4.0][cc-by-sa-image]][cc-by-sa]
 
